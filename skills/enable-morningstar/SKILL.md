@@ -1,9 +1,9 @@
 ---
-name: Setup Morningstar
+name: Enable Morningstar
 description: Make Morningstar fire automatically after completed tasks (always-on) by wiring it into your harness instructions/config. Run once per machine or project.
 ---
 
-# Setup Morningstar
+# Enable Morningstar
 
 When the user runs this skill, configure Morningstar to be always-on in the detected harness. Do not just describe steps — perform the edits.
 

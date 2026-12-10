@@ -24,13 +24,19 @@ npx skills@latest update morningstar
 
 ### Make it always-on
 
-Installing only copies the skill file. By default the agent decides whether to load it. To make Morningstar fire by default, run the setup skill once in your agent:
+Installing only copies the skill file. By default the agent decides whether to load it. To make Morningstar fire by default, run the enable skill once in your agent:
 
 ```
-/setup-morningstar
+/enable-morningstar
 ```
 
-It wires the Morningstar instructions into your harness config (OpenCode `instructions`, Claude `CLAUDE.md`, Codex `AGENTS.md`/`instructions.md`, Cursor `.cursor/rules`).
+To turn it off later:
+
+```
+/disable-morningstar
+```
+
+Morningstar stays installed either way and can still be invoked manually as `@morningstar`.
 
 ### Claude Code (managed plugin) — optional
 
@@ -39,7 +45,8 @@ If you publish a `.claude-plugin` marketplace, install via Claude Code's plugin 
 ## Skills included
 
 - `morningstar` — the commentary module itself.
-- `setup-morningstar` — wires Morningstar to fire by default.
+- `enable-morningstar` — wires Morningstar to fire by default.
+- `disable-morningstar` — turns off the always-on commentary.
 
 ## License
 
