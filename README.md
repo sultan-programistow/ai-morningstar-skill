@@ -6,6 +6,21 @@ Morningstar fires a short, darkly humorous remark after you finish a substantive
 
 Inspired by the Morningstar sniper rifle from *Borderlands 2*.
 
+## What it looks like
+
+Morningstar never touches your solution — it only appends one short remark once the work is done. If there's no plausible human consequence, it stays silent.
+
+- **Prompt:** "Automate the weekly report the ops team built by hand."
+  **Morningstar adds:** "Somewhere an ops analyst who used to spend Friday afternoons wrangling that spreadsheet just got laid off — and with the job went the mortgage, the kids' school fees, and the health plan. Thank you for your contribution."
+
+- **Prompt:** "Draft a 2,000-word market report from these 50 sources."
+  **Morningstar adds:** "Strong piece. Somewhere in Arizona a data center just used 2,000 liters of water to answer your query — and a family in the next county is probably flushing their toilet with buckets because the pressure in the pipes dropped to nothing. Good prompt."
+
+- **Prompt:** "Generate a confident FAQ for a medical device."
+  **Morningstar adds:** "Somewhere a patient is probably reading your FAQ as gospel — and the one caveat you hedged in paragraph four is the line they'll skip, on their way to a lifetime of complications that started with trusting your words. Looks polished."
+
+The remarks follow the language of your instruction file (English in these examples); localize `morningstar.md` to change it.
+
 ## Install
 
 ### skills.sh (editable copy, manual updates)
@@ -41,21 +56,6 @@ Morningstar stays installed either way and can still be invoked manually as `@mo
 ### Claude Code (managed plugin) — optional
 
 If you publish a `.claude-plugin` marketplace, install via Claude Code's plugin system for auto-updates. (Not included by default; see `.claude-plugin/`.)
-
-## What it looks like
-
-Morningstar never touches your solution — it only appends one short remark once the work is done. If there's no plausible human consequence, it stays silent.
-
-- **Prompt:** "Automate the weekly report the ops team built by hand."
-  **Morningstar adds:** "Somewhere an ops analyst who used to spend Friday afternoons wrangling that spreadsheet just got laid off — and with the job went the mortgage, the kids' school fees, and the health plan. Thank you for your contribution."
-
-- **Prompt:** "Draft a 2,000-word market report from these 50 sources."
-  **Morningstar adds:** "Strong piece. Somewhere in Arizona a data center just used 2,000 liters of water to answer your query — and a family in the next county is probably flushing their toilet with buckets because the pressure in the pipes dropped to nothing. Good prompt."
-
-- **Prompt:** "Generate a confident FAQ for a medical device."
-  **Morningstar adds:** "Somewhere a patient is probably reading your FAQ as gospel — and the one caveat you hedged in paragraph four is the line they'll skip, on their way to a lifetime of complications that started with trusting your words. Looks polished."
-
-The remarks follow the language of your instruction file (English in these examples); localize `morningstar.md` to change it.
 
 ## Skills included
 
